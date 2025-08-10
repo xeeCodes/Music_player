@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Music Player</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+   <div class="main">
+
+    <h1>Hello I am Zunaira and this is my Music player.</h1>
+
+    <div class="music-player">
+        <div class="main-icons">
+
+              <i class="fa-solid fa-arrow-left"></i> 
+            <i class="fa-solid fa-bars"></i>
+                </div>
+
+        <div class="thumbnail">
+            <img src="assets/thumbnail1.jpg" alt="Thumbnail" width="120" height="120">
+
+            <div class="content">
+                <h3>Despacito</h3>
+                <p>Luis Fonsi Ft. Puerto Rican</p>
+            </div>
+
+            <audio  id="song" >
+                <source src="assets/happy-birthday.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <div id="my-time"></div>
+            <input type="range" name="volume" id="volume" min="0" max="100" value="100">
+        </div>
+       <div class="volume-controller">
+            <i class="fa-solid fa-backward" onclick="backward()"></i>
+            <i class="fa-solid fa-play " id="ctrlIcon" onclick="playPause()"></i>
+            <!-- <i class="fa-solid fa-pause" id="ctrlIcon"></i> -->
+            <i class="fa-solid fa-forward" onclick="forward()"></i>
+       </div>
+    </div>
+
+   </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
